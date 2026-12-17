@@ -1,0 +1,26 @@
+size_rank,unitid,name,city,state,zip5,lat,lon,ownership,enrollment,campus_type,room_board_on_campus,room_board_off_campus
+1,104151,Arizona State University Campus Immersion,Tempe,AZ,85287,33.417721,-111.934383,Public,64674,"Large, mostly residential",17754.0,15456.0
+2,228723,Texas A&M University-College Station,College Station,TX,77843,30.618726,-96.336475,Public,59615,"Large, mostly commuter",12522.0,11304.0
+3,132903,University of Central Florida,Orlando,FL,32816,28.602159,-81.200889,Public,59146,"Large, mostly commuter",13412.0,13412.0
+4,204796,Ohio State University-Main Campus,Columbus,OH,43201,39.999803,-83.007525,Public,45638,"Large, mostly residential",15178.0,14578.0
+5,243780,Purdue University-Main Campus,West Lafayette,IN,47907,40.428206,-86.914435,Public,44503,"Large, mostly residential",13720.0,13720.0
+6,228778,The University of Texas at Austin,Austin,TX,78705,30.282825,-97.738273,Public,42855,"Large, mostly commuter",15420.0,15510.0
+7,104179,University of Arizona,Tucson,AZ,85721,32.232672,-110.950815,Public,42537,"Large, mostly commuter",17300.0,12750.0
+8,214777,Pennsylvania State University-Main Campus,University Park,PA,16802,40.7965,-77.862848,Public,42284,Not classified,15346.0,18276.0
+9,486840,Kennesaw State University,Kennesaw,GA,30144,34.038807,-84.583052,Public,41254,"Large, mostly commuter",13795.0,16838.0
+10,171100,Michigan State University,East Lansing,MI,48824,42.73212,-84.476111,Public,40922,"Large, mostly residential",12928.0,12928.0
+11,133951,Florida International University,Miami,FL,33199,25.75732,-80.373928,Public,39508,"Large, mostly commuter",13852.0,14102.0
+12,110565,California State University-Fullerton,Fullerton,CA,92832,33.881506,-117.885446,Public,38546,"Large, mostly commuter",21157.0,19862.0
+13,225511,University of Houston,Houston,TX,77204,29.720393,-95.343537,Public,38380,"Large, mostly commuter",11286.0,11234.0
+14,151351,Indiana University-Bloomington,Bloomington,IN,47405,39.16609,-86.526559,Public,37806,"Large, mostly residential",14160.0,14160.0
+15,186380,Rutgers University-New Brunswick,New Brunswick,NJ,08901,40.498769,-74.446251,Public,37751,"Large, mostly residential",16720.0,19158.0
+16,137351,University of South Florida,Tampa,FL,33620,28.061458,-82.413232,Public,37207,"Large, mostly commuter",14824.0,13792.0
+17,240444,University of Wisconsin-Madison,Madison,WI,53706,43.075409,-89.404098,Public,36902,"Large, mostly residential",14520.0,14520.0
+18,145637,University of Illinois Urbana-Champaign,Champaign,IL,61820,40.104718,-88.229114,Public,36258,"Large, mostly residential",15184.0,
+19,228459,Texas State University,San Marcos,TX,78666,29.888885,-97.943029,Public,36177,"Large, mostly commuter",13000.0,13230.0
+20,110583,California State University-Long Beach,Long Beach,CA,90840,33.782818,-118.11204,Public,35924,"Large, mostly commuter",17382.0,22752.0
+21,134130,University of Florida,Gainesville,FL,32611,29.64629,-82.347911,Public,35629,"Large, mostly residential",12615.0,12615.0
+22,122409,San Diego State University,San Diego,CA,92182,32.77525,-117.071228,Public,35377,"Large, mostly commuter",23736.0,18406.0
+23,110680,University of California-San Diego,La Jolla,CA,92093,32.877749,-117.235866,Public,34948,"Large, highly residential",19632.0,19525.0
+24,227216,University of North Texas,Denton,TX,76203,33.211178,-97.148422,Public,34341,"Large, mostly commuter",11531.0,11934.0
+25,170976,University of Michigan-Ann Arbor,Ann Arbor,MI,48109,42.278374,-83.73481,Public,34177,"Large, mostly residential",16246.0,16246.0

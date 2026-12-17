@@ -1,0 +1,17 @@
+# Dashboard
+streamlit>=1.40
+plotly>=5.24
+
+# Data handling
+pandas>=2.2
+pyarrow>=17.0
+
+# Downloading data and reading API keys
+requests>=2.32
+python-dotenv>=1.0
+
+# Notebooks
+jupyterlab>=4.2
+
+# Testing
+pytest>=8.0

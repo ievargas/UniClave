@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets: never commit API keys
+.env
+.streamlit/secrets.toml
+
+# Downloaded and generated data (large, re-creatable with scripts/refresh_data.py)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Installers downloaded into the project folder
+*.exe
+*.msi
